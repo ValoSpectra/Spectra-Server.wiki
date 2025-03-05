@@ -37,7 +37,7 @@ services:
       - "5200:5200"
     environment:
       INSECURE: true
-      REQUIRE_KEY_ATUH: false
+      REQUIRE_AUTH_KEY: false
     volumes:
       - ./keys:/app/keys
   frontend:
